@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Bank</title>
+  
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+  <!-- Internal CSS -->
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #f3f9ff, #e1bee7);
+    }
+    .navbar {
+      background: #512da8 !important;
+    }
+    .navbar a, .navbar span {
+      color: white !important;
+      font-weight: 500;
+    }
+    .hero-section {
+      padding: 60px 0;
+    }
+    .hero-section img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    }
+    .feature-card {
+      border-radius: 15px;
+      transition: 0.3s;
+    }
+    .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    }
+    footer {
+      background: #311b92;
+      color: white;
+    }
+    footer a {
+      color: #ffd54f !important;
+    }
+    #transaction-history {
+      max-height: 200px;
+      overflow-y: auto;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center">
+        <i class="fa-solid fa-building-columns fa-xl me-2"></i>
+        <span>My Bank</span>
+      </a>
+      <div class="d-flex">
+        <a href="reg.html" class="btn btn-outline-light me-2"><i class="fa-solid fa-user-plus"></i> Register</a>
+        <a href="login.html" class="btn btn-warning"><i class="fa-solid fa-right-to-bracket"></i> Login</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section text-center container">
+    <div class="row align-items-center">
+      <div class="col-md-6 text-start">
+        <h1 class="fw-bold text-primary">Welcome to My Bank</h1>
+        <p class="mt-3">Experience secure and modern online banking. Manage your money, pay bills, and access your account anytime, anywhere.</p>
+        <a href="#about" class="btn btn-primary btn-lg mt-3">Learn More</a>
+      </div>
+      <div class="col-md-6">
+        <img src="https://media.istockphoto.com/id/2199565542/photo/senior-couple-meeting-with-financial-advisor-stock-photo.webp?a=1&b=1&s=612x612&w=0&k=20&c=kGq3IHKbDGPPnz90YdCkvViUHFoyMxCkfavoFA0vo8s=" alt="Bank illustration">
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="container py-5 text-center">
+    <h2 class="text-primary mb-3">About Us</h2>
+    <p>My Bank has been serving millions of happy customers since 1990, providing reliable, modern, and secure banking services across the globe.
+
+We are more than just a bank – we are a trusted partner in your financial journey. With cutting-edge technology and a strong customer-first approach, we make sure your money works for you.
+
+ Our Mission:
+To make financial services accessible, easy, and secure for everyone – anytime, anywhere.
+
+ Our Vision:
+To be the most trusted digital-first bank, helping individuals, families, and businesses achieve their goals through innovation and transparency.</p>
+  </section>
+
+ <!-- Services Section -->
+<section class="container py-5 text-center">
+  <h2 class="text-primary mb-4">Our Services</h2>
+  <div class="row g-4">
+
+    <!-- Loans Card -->
+    <div class="col-md-4">
+      <a href="loans.html" class="text-decoration-none">
+        <div class="card p-4 feature-card h-100 shadow-sm service-card">
+          <i class="fa-solid fa-coins fa-2x text-warning mb-3"></i>
+          <h5 class="text-dark">Loans</h5>
+          <p class="text-muted">Get personal and business loans at the lowest interest rates.</p>
+        </div>
+      </a>
+    </div>
+
+    <!-- Insurance Card -->
+    <div class="col-md-4">
+      <a href="insu.html" class="text-decoration-none">
+        <div class="card p-4 feature-card h-100 shadow-sm service-card">
+          <i class="fa-solid fa-shield-halved fa-2x text-info mb-3"></i>
+          <h5 class="text-dark">Insurance</h5>
+          <p class="text-muted">Protect your life, health, and assets with our trusted insurance plans.</p>
+        </div>
+      </a>
+    </div>
+
+    <!-- Investments Card -->
+    <div class="col-md-4">
+      <a href="invastment.html" class="text-decoration-none">
+        <div class="card p-4 feature-card h-100 shadow-sm service-card">
+          <i class="fa-solid fa-chart-line fa-2x text-success mb-3"></i>
+          <h5 class="text-dark">Investments</h5>
+          <p class="text-muted">Grow your wealth with safe and profitable investment options.</p>
+        </div>
+      </a>
+    </div>
+
+    <!-- Deposit Card -->
+    <div class="col-md-4">
+      <a href="dposite.html" class="text-decoration-none">
+        <div class="card p-4 feature-card h-100 shadow-sm service-card">
+          <i class="fa-solid fa-wallet fa-2x text-primary mb-3"></i>
+          <h5 class="text-dark">Deposit</h5>
+          <p class="text-muted">Easily deposit funds into your account with secure transactions.</p>
+        </div>
+      </a>
+    </div>
+
+    <!-- Withdrawal Card -->
+    <div class="col-md-4">
+      <a href="withd.html" class="text-decoration-none">
+        <div class="card p-4 feature-card h-100 shadow-sm service-card">
+          <i class="fa-solid fa-hand-holding-dollar fa-2x text-danger mb-3"></i>
+          <h5 class="text-dark">Withdrawal</h5>
+          <p class="text-muted">Withdraw your money quickly and safely anytime, anywhere.</p>
+        </div>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- Optional CSS for hover effect -->
+<style>
+  .service-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 12px;
+  }
+  .service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 12px 25px rgba(0,0,0,0.15);
+  }
+</style>
+
+
+
+  <!-- Dashboard (after login) -->
+  <section id="dashboard" class="vh-100 d-none align-items-center justify-content-center">
+    <div class="card shadow-lg p-4" style="width: 500px;">
+      <h4 class="text-center text-success mb-3">Welcome to Your Dashboard</h4>
+      <p><b>Username:</b> <span id="dash_user"></span></p>
+      <p><b>Account No:</b> <span id="dash_acno"></span></p>
+      <p><b>Balance:</b> ₹ <span id="dash_balance">0</span></p>
+
+      <input type="number" id="amount" placeholder="Enter Amount" class="form-control mb-2" />
+      <div class="d-flex justify-content-between">
+        <button class="btn btn-success" onclick="deposit()">Deposit</button>
+        <button class="btn btn-danger" onclick="withdraw()">Withdraw</button>
+      </div>
+
+      <!-- Transaction History -->
+      <h5 class="mt-4">Transaction History</h5>
+      <ul id="transaction-history" class="list-group"></ul>
+
+      <button class="btn btn-secondary w-100 mt-3" onclick="logout()">Logout</button>
+    </div>
+  </section>
+
+  <!-- Contact Us -->
+  <section id="contact" class="container py-5 text-center">
+    <h2 class="text-primary mb-3">Contact Us</h2>
+    <form class="mx-auto" style="max-width: 500px;">
+      <input type="text" class="form-control mb-2" placeholder="Your Name" required>
+      <input type="email" class="form-control mb-2" placeholder="Your Email" required>
+      <textarea class="form-control mb-2" rows="3" placeholder="Your Message"></textarea>
+      <button class="btn btn-primary w-100">Send Message</button>
+    </form>
+    <iframe class="mt-3" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62865.55783626531!2d76.35068085!3d10.008816000000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b080c8e94a07a07%3A0x49921cdfae82660!2sKakkanad%2C%20Kerala!5e0!3m2!1sen!2sin!4v1758784215298!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" width="100%" height="250" style="border:0;" allowfullscreen=""></iframe>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center p-4">
+    <p class="mb-1">© 2025 MyBank. All Rights Reserved.</p>
+    <div class="mb-2">
+      <a href="#"><i class="fab fa-facebook me-3"></i></a>
+      <a href="#"><i class="fab fa-twitter me-3"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+    </div>
+    <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a>
+  </footer>
+
+  <!-- Internal JS -->
+  <script>
+    // Register User
+    function registerUser() {
+      const username = document.getElementById('username')?.value;
+      const accountno = document.getElementById('reg_accountno')?.value;
+      const password = document.getElementById('reg_password')?.value;
+
+      if (!username || !accountno || !password) {
+        alert("Please fill all fields");
+        return;
+      }
+      if (localStorage.getItem(accountno)) {
+        alert("Account already exists!");
+        return;
+      }
+
+      const accountDetails = { username, acno: accountno, password, balance: 0, history: [] };
+      localStorage.setItem(accountno, JSON.stringify(accountDetails));
+      alert("Registration successful!");
+    }
+
+    // Login User
+    function loginuser() {
+      const accountno = document.getElementById('accountno')?.value;
+      const password = document.getElementById('password')?.value;
+
+      if (!accountno || !password) {
+        alert("Please enter all fields");
+        return;
+      }
+      if (!(accountno in localStorage)) {
+        alert("Incorrect account number");
+        return;
+      }
+
+      const accountDetails = JSON.parse(localStorage.getItem(accountno));
+      if (password !== accountDetails.password) {
+        alert("Incorrect password");
+        return;
+      }
+
+      localStorage.setItem("currentUser", accountno);
+      document.getElementById("dashboard").classList.remove("d-none");
+
+      document.getElementById("dash_user").innerText = accountDetails.username;
+      document.getElementById("dash_acno").innerText = accountno;
+      document.getElementById("dash_balance").innerText = accountDetails.balance;
+      loadHistory(accountDetails.history);
+    }
+
+    // Deposit
+    function deposit() {
+      const accountno = localStorage.getItem("currentUser");
+      const accountDetails = JSON.parse(localStorage.getItem(accountno));
+      const amount = Number(document.getElementById("amount").value);
+
+      if (amount <= 0) {
+        alert("Enter valid amount");
+        return;
+      }
+      accountDetails.balance += amount;
+      accountDetails.history.push("Deposited ₹" + amount);
+      localStorage.setItem(accountno, JSON.stringify(accountDetails));
+
+      document.getElementById("dash_balance").innerText = accountDetails.balance;
+      loadHistory(accountDetails.history);
+    }
+
+    // Withdraw
+    function withdraw() {
+      const accountno = localStorage.getItem("currentUser");
+      const accountDetails = JSON.parse(localStorage.getItem(accountno));
+      const amount = Number(document.getElementById("amount").value);
+
+      if (amount <= 0) {
+        alert("Enter valid amount");
+        return;
+      }
+      if (amount > accountDetails.balance) {
+        alert("Insufficient balance!");
+        return;
+      }
+      accountDetails.balance -= amount;
+      accountDetails.history.push("Withdrew ₹" + amount);
+      localStorage.setItem(accountno, JSON.stringify(accountDetails));
+
+      document.getElementById("dash_balance").innerText = accountDetails.balance;
+      loadHistory(accountDetails.history);
+    }
+
+    // Load Transaction History
+    function loadHistory(history) {
+      const historyList = document.getElementById("transaction-history");
+      historyList.innerHTML = "";
+      history.forEach(item => {
+        const li = document.createElement("li");
+        li.className = "list-group-item";
+        li.textContent = item;
+        historyList.appendChild(li);
+      });
+    }
+
+    // Logout
+    function logout() {
+      localStorage.removeItem("currentUser");
+      document.getElementById("dashboard").classList.add("d-none");
+      alert("Logged out successfully!");
+    }
+  </script>
+</body>
+</html>

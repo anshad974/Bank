@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bank Register</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* General Body Styling */
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #ffecd2, #fcb69f);
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Register Section */
+    #register {
+      height: 100vh;
+    }
+
+    /* Card Styling */
+    #register .card {
+      border-radius: 20px;
+      background: #ffffff;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    #register .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Inputs */
+    #register .form-control {
+      border-radius: 10px;
+      padding: 12px;
+      border: 1px solid #ddd;
+      transition: all 0.3s ease;
+    }
+
+    #register .form-control:focus {
+      border-color: #ff758c;
+      box-shadow: 0 0 8px rgba(255, 117, 140, 0.5);
+    }
+
+    /* Button */
+    #register .btn-primary {
+      border-radius: 10px;
+      padding: 12px;
+      font-weight: bold;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      border: none;
+      transition: all 0.3s ease;
+    }
+
+    #register .btn-primary:hover {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      transform: scale(1.03);
+    }
+
+    /* Title */
+    #register h4 {
+      font-weight: 600;
+      color: #764ba2;
+    }
+
+    /* Extra Links */
+    #register .extra-links {
+      font-size: 0.9rem;
+    }
+    #register .extra-links a {
+      text-decoration: none;
+      color: #764ba2;
+    }
+    #register .extra-links a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Register Section -->
+  <section id="register" class="vh-100 d-flex align-items-center justify-content-center">
+    <div class="card shadow-lg p-4" style="width: 400px;">
+      <h4 class="text-center mb-3">Register</h4>
+      <input type="text" id="username" placeholder="User Name" class="form-control mb-3" />
+      <input type="text" id="reg_accountno" placeholder="Account Number" class="form-control mb-3" />
+      <input type="password" id="reg_password" placeholder="Password" class="form-control mb-3" />
+      <button class="btn btn-primary w-100 mb-3" onclick="registerUser()">Register</button>
+      <div class="text-center extra-links">
+        <a href="#">Already have an account? Login</a>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    function registerUser() {
+      let username = document.getElementById("username").value;
+      let account = document.getElementById("reg_accountno").value;
+      let pass = document.getElementById("reg_password").value;
+
+      if (username === "" || account === "" || pass === "") {
+        alert("Please fill all the fields!");
+      } else {
+        alert("User Registered Successfully! Welcome " + username);
+      }
+    }
+  </script>
+
+</body>
+</html>
